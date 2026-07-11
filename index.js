@@ -5,7 +5,7 @@ const PORT = 3000;
 
 // Home Route
 app.get("/", (req, res) => {
-    res.send("Hello, Express!");
+    res.send("CI/CD Working!");
 });
 
 // About Route
